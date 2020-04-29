@@ -74,3 +74,26 @@ confload.runOf('ModeLoad', (modeload) => {
 ```
 
 > [run.js 说明](./run.js?sort_id=1861189)
+
+
+## 源码的查看顺序：
+- **配置文件，启动框架并连接用户代码**<br/>
+/webpack.conf.js
+- **加载顺序表**<br/>
+/PDWebpack/load/load.js
+- **导入外置依赖**<br/>
+/PDWebpack/load/requireLib.js
+- **路径常量**<br/>
+/PDWebpack/config/pathConf.js
+- **webpack 配置模版**<br/>
+/PDWebpack/config/webpack/conf.js
+- **框架配置转 webpack 配置工具**<br/>
+/PDWebpack/lib/confToWebpack.js
+- **框架配置文件**<br/>
+/PDWebpack/config/conf.js
+- **框架模块加载工具**<br/>
+/PDWebpack/lib/confload/ConfigLoad.js
+- **框架模块**<br/>
+/PDWebpack/lib/confload/INCL.js
+- **webpack 模块配置**<br/>
+/PDWebpack/config/plugins/pluginsload.js
